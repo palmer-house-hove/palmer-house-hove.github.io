@@ -18,4 +18,5 @@ Local copies of appliance manuals, kept so they don't disappear when manufacture
 | `kartell-pure-shower.pdf` | <https://www.heatandplumb.com/media/prestige/datasheets/file-511688.pdf> |
 | `kudox-towel-rail.pdf` | <https://www.kudox.com/wp-content/uploads/2017/11/5060235340338-Kudox-Electric-Towel-Rail-Straight-Standard-500mm-x-1100mm-Chrome-Data-Sheet.pdf> |
 | `joule-cyclone-water-tank.pdf` | <https://jouleuk.co.uk/wp-content/uploads/2023/08/INSMAN-JG-019-Installation-Manual-V5.pdf> (dead link, recovered from the [Wayback Machine](https://web.archive.org/web/20231026190229/https://jouleuk.co.uk/wp-content/uploads/2023/08/INSMAN-JG-019-Installation-Manual-V5.pdf)) |
+| `timeguard-fst77-timer.pdf` | https://www.tlc-direct.co.uk/Technical/DataSheets/Timeguard/SMFST24_Inst.pdf
 | `fermax-neo-intercom.pdf` | <https://www.fermax.com/.doc-download?type=handbook&slug=970201ib-manual-usuario-monitor-neo-meet-v03-00-esp-ing&lang=en> (dead link, recovered from the [Wayback Machine](https://web.archive.org/web/20240808233949/https://www.fermax.com/.doc-download?type=handbook&slug=970201ib-manual-usuario-monitor-neo-meet-v03-00-esp-ing&lang=en)) |
